@@ -5,12 +5,6 @@
     <link>https://www.wsj.com/world</link>
     <description>Custom RSS feed for WSJ_China</description>
     <item>
-      <title>Inside China’s $4 Billion Secondhand Luxury Boom</title>
-      <link>https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=rss_worldnews</link>
-      <description>Watch WSJ’s Hannah Miao explore one of China’s biggest resale megastores to understand what’s behind the country’s shifting consumer habits.</description>
-      <pubDate>Fri, 27 Nov 2026 17:12:00 GMT</pubDate>
-    </item>
-    <item>
       <title>A Game-Changing Move Just Gave America the Edge Over China in AI</title>
       <link>https://www.wsj.com/tech/a-game-changing-move-just-gave-america-the-edge-over-china-in-ai-53492e2c?mod=rss_worldnews</link>
       <description>Washington closed a loophole that let Chinese companies access Nvidia chips and added overseas cops to curb smuggling.</description>
@@ -27,6 +21,12 @@
       <link>https://www.wsj.com/opinion/treasury-aims-at-china-hits-american-cancer-patients-c6656739?mod=rss_worldnews</link>
       <description>A proposed federal ban on U.S. joint ventures with Chinese biotech could cut drug development in oncology by about 20%.</description>
       <pubDate>Fri, 27 Nov 2026 21:46:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inside China’s $4 Billion Secondhand Luxury Boom</title>
+      <link>https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=rss_worldnews</link>
+      <description>Watch WSJ’s Hannah Miao explore one of China’s biggest resale megastores to understand what’s behind the country’s shifting consumer habits.</description>
+      <pubDate>Fri, 27 Nov 2026 17:12:00 GMT</pubDate>
     </item>
     <item>
       <title>China Takes Down Shanghai Party Boss Once Seen as Potential Leader</title>
@@ -51,12 +51,6 @@
       <link>https://www.wsj.com/world/china/the-gap-between-chinas-military-spectacle-and-battlefield-reality-3e32e7ed?mod=rss_worldnews</link>
       <description>Plus, U.S. chip restrictions deepen China’s AI computing crunch and the shadow network behind Nvidia’s China chip-smuggling scandal resurfaces.</description>
       <pubDate>Tue, 24 Nov 2026 11:55:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>China to Suspend Some Critical-Material Export Curbs to U.S. Until January</title>
-      <link>https://www.wsj.com/economy/trade/china-to-suspend-some-critical-material-export-curbs-to-u-s-until-january-35bc8dca?mod=rss_worldnews</link>
-      <description>China extended its suspension of export restrictions on some critical materials to the U.S., just days  after last week’s Shenzhen summit between President Trump and Chinese leader Xi Jinping.</description>
-      <pubDate>Tue, 24 Nov 2026 11:13:00 GMT</pubDate>
     </item>
     <item>
       <title>China’s Push for Influence in the South Pacific Is Running Into Resistance</title>
