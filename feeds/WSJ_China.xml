@@ -5,10 +5,10 @@
     <link>https://www.wsj.com/world</link>
     <description>Custom RSS feed for WSJ_China</description>
     <item>
-      <title>A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.</title>
-      <link>https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c?mod=rss_worldnews</link>
-      <description>China’s stranglehold on global manufacturing is squeezing factories around the world. “This is a crucial strategic vulnerability.”</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:00 GMT</pubDate>
+      <title>Alleged Spy for China Is Arrested in Australia</title>
+      <link>https://www.wsj.com/world/china/alleged-spy-for-china-is-arrested-in-australia-4679e11f?mod=rss_worldnews</link>
+      <description>The man was tasked with keeping tabs on Hong Kong democracy activists, religious figures and government officials on behalf of China’s Ministry of State Security.</description>
+      <pubDate>Tue, 08 Dec 2026 09:20:00 GMT</pubDate>
     </item>
     <item>
       <title>China Vows to Maintain Policy Support in 2027</title>
@@ -17,10 +17,22 @@
       <pubDate>Mon, 07 Dec 2026 07:17:00 GMT</pubDate>
     </item>
     <item>
-      <title>See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China</title>
-      <link>https://www.wsj.com/world/asia/see-the-drone-hellscape-that-taiwan-hopes-will-stop-china-6723ad06?mod=rss_worldnews</link>
-      <description>A barrage of drones—aerial, underwater and on the water’s surface—will systematically flood the battlefield in a ring around Taiwan, overwhelming the enemy.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <title>China’s Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech</title>
+      <link>https://www.wsj.com/world/china/chinas-politburo-sticks-to-policy-playbook-while-quietly-sharpening-focus-on-tech-cc1b4537?mod=rss_worldnews</link>
+      <description>Chinese leaders have once again pledged to support consumption and stabilize the real-estate sector, but analysts believe Beijing’s real focus remains on building technological prowess.</description>
+      <pubDate>Tue, 08 Dec 2026 08:32:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>China’s Export Machine Roared On in November</title>
+      <link>https://www.wsj.com/economy/trade/chinas-export-machine-roared-on-in-november-8671a9b0?mod=rss_worldnews</link>
+      <description>Chinese exports jumped more than 30% from a year earlier in November, putting the country on track to surpass its $1.19 trillion trade surplus last year.</description>
+      <pubDate>Tue, 08 Dec 2026 04:13:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.</title>
+      <link>https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c?mod=rss_worldnews</link>
+      <description>China’s stranglehold on global manufacturing is squeezing factories around the world. “This is a crucial strategic vulnerability.”</description>
+      <pubDate>Mon, 07 Dec 2026 02:00:00 GMT</pubDate>
     </item>
     <item>
       <title>The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce</title>
@@ -29,16 +41,10 @@
       <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Beijing Thinks It Has Trump Handled. It’s About to Learn His Limits.</title>
-      <link>https://www.wsj.com/world/china/beijing-thinks-it-has-trump-handled-its-about-to-learn-his-limits-cf3daeeb?mod=rss_worldnews</link>
-      <description>Plus, tariff proposals threaten a fragile U.S.-China trade truce, and Xi’s purges have left Chinese officials paralyzed by fear.</description>
-      <pubDate>Tue, 01 Dec 2026 11:55:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Trump Administration Issues Blunt Warning About China Commercial Ties</title>
-      <link>https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews</link>
-      <description>American businesses could face retaliation amid what U.S. agencies say is a deteriorating investment climate in China.</description>
-      <pubDate>Mon, 30 Nov 2026 23:07:00 GMT</pubDate>
+      <title>See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China</title>
+      <link>https://www.wsj.com/world/asia/see-the-drone-hellscape-that-taiwan-hopes-will-stop-china-6723ad06?mod=rss_worldnews</link>
+      <description>A barrage of drones—aerial, underwater and on the water’s surface—will systematically flood the battlefield in a ring around Taiwan, overwhelming the enemy.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>China’s Push for Influence in the South Pacific Is Running Into Resistance</title>
@@ -57,6 +63,12 @@
       <link>https://www.wsj.com/world/the-u-s-navys-new-insurance-policy-for-war-with-china-is-an-australian-base-764af616?mod=rss_worldnews</link>
       <description>The Pentagon plans to deploy submarines to an expanding facility in allies’ strategy to deter Beijing.</description>
       <pubDate>Sun, 08 Feb 2026 03:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.</title>
+      <link>https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c?mod=rss_worldnews</link>
+      <description>China’s stranglehold on global manufacturing is squeezing factories around the world. “This is a crucial strategic vulnerability.”</description>
+      <pubDate>Mon, 07 Dec 2026 02:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
