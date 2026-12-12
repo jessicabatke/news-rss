@@ -5,10 +5,16 @@
     <link>https://www.wsj.com/world</link>
     <description>Custom RSS feed for WSJ_China</description>
     <item>
-      <title>China’s War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them</title>
-      <link>https://www.wsj.com/world/china/chinas-war-on-fake-goods-takes-a-twist-now-it-hunts-those-exposing-them-d3ed86ce?mod=rss_worldnews</link>
-      <description>Beijing accuses professional fake-busters of extortion and “provoking trouble,” while the U.S. had complained about a rising tide of counterfeits.</description>
-      <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+      <title>Caught Between Trump and China, Japan Sets Big Uplift in Defense Spending</title>
+      <link>https://www.wsj.com/world/asia/caught-between-trump-and-china-japan-to-boost-defense-spending-c2fc09c6?mod=rss_worldnews</link>
+      <description>The prime minister said spending will reach 3% of GDP in 2031, falling short of Washington’s demands.</description>
+      <pubDate>Fri, 11 Dec 2026 16:59:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week</title>
+      <link>https://www.wsj.com/world/china/trump-calls-chinas-xi-jinping-as-friction-emerges-ahead-of-meeting-week-e45796f4?mod=rss_worldnews</link>
+      <description>The president said his administration has expedited visa arrangements for family to attend the funeral of a Chinese chef killed in New York.</description>
+      <pubDate>Fri, 11 Dec 2026 05:17:00 GMT</pubDate>
     </item>
     <item>
       <title>China’s Censors Tackle Billionaire Romance and Other ‘Vulgar’ Microdrama Tropes</title>
@@ -27,6 +33,12 @@
       <link>https://www.wsj.com/opinion/will-china-slow-down-ai-if-america-does-not-a-chance-dc34f539?mod=rss_worldnews</link>
       <description>The U.S. must dominate the race. To do so, we need to build the best chips and keep them from Beijing.</description>
       <pubDate>Thu, 10 Dec 2026 19:02:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>China’s War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them</title>
+      <link>https://www.wsj.com/world/china/chinas-war-on-fake-goods-takes-a-twist-now-it-hunts-those-exposing-them-d3ed86ce?mod=rss_worldnews</link>
+      <description>Beijing accuses professional fake-busters of extortion and “provoking trouble,” while the U.S. had complained about a rising tide of counterfeits.</description>
+      <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China</title>
@@ -53,12 +65,6 @@
       <pubDate>Tue, 08 Dec 2026 09:20:00 GMT</pubDate>
     </item>
     <item>
-      <title>China’s Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech</title>
-      <link>https://www.wsj.com/world/china/chinas-politburo-sticks-to-policy-playbook-while-quietly-sharpening-focus-on-tech-cc1b4537?mod=rss_worldnews</link>
-      <description>Chinese leaders have once again pledged to support consumption and stabilize the real-estate sector, but analysts believe Beijing’s real focus remains on building technological prowess.</description>
-      <pubDate>Tue, 08 Dec 2026 08:32:00 GMT</pubDate>
-    </item>
-    <item>
       <title>China’s Push for Influence in the South Pacific Is Running Into Resistance</title>
       <link>https://www.wsj.com/world/chinas-push-for-influence-in-the-south-pacific-is-running-into-resistance-2f51f7e5?mod=rss_worldnews</link>
       <description>Washington is enjoying a boost in the region’s strategic islands as political winds shift and Australia pursues aggressive diplomacy.</description>
@@ -83,10 +89,10 @@
       <pubDate>Mon, 07 Dec 2026 02:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China</title>
-      <link>https://www.wsj.com/world/asia/see-the-drone-hellscape-that-taiwan-hopes-will-stop-china-6723ad06?mod=rss_worldnews</link>
-      <description>A barrage of drones—aerial, underwater and on the water’s surface—will systematically flood the battlefield in a ring around Taiwan, overwhelming the enemy.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week</title>
+      <link>https://www.wsj.com/world/china/trump-calls-chinas-xi-jinping-as-friction-emerges-ahead-of-meeting-week-e45796f4?mod=rss_worldnews</link>
+      <description>The president said his administration has expedited visa arrangements for family to attend the funeral of a Chinese chef killed in New York.</description>
+      <pubDate>Fri, 11 Dec 2026 05:17:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
