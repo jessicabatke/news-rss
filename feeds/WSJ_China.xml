@@ -5,16 +5,22 @@
     <link>https://www.wsj.com/world</link>
     <description>Custom RSS feed for WSJ_China</description>
     <item>
-      <title>Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy</title>
-      <link>https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews</link>
-      <description>Investigators looking into the city’s former party chief have questioned AI company executives.</description>
-      <pubDate>Sun, 13 Dec 2026 03:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Caught Between Trump and China, Japan Sets Big Uplift in Defense Spending</title>
       <link>https://www.wsj.com/world/asia/caught-between-trump-and-china-japan-to-boost-defense-spending-c2fc09c6?mod=rss_worldnews</link>
       <description>The prime minister said spending will reach 3% of GDP in 2031, falling short of Washington’s demands.</description>
       <pubDate>Fri, 11 Dec 2026 16:59:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases</title>
+      <link>https://www.wsj.com/politics/national-security/china-prisoner-release-us-travel-alert-58c10916?mod=rss_worldnews</link>
+      <description>The warning came before President Trump and Chinese leader Xi Jinping are scheduled to meet at G-20 this week in Florida.</description>
+      <pubDate>Sun, 13 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy</title>
+      <link>https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews</link>
+      <description>Investigators looking into the city’s former party chief have questioned AI company executives.</description>
+      <pubDate>Sun, 13 Dec 2026 03:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week</title>
@@ -35,18 +41,6 @@
       <pubDate>Wed, 09 Dec 2026 22:10:00 GMT</pubDate>
     </item>
     <item>
-      <title>Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China</title>
-      <link>https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews</link>
-      <description>The denial from Alice Huang’s former company comes a day after federal officials charged Shuwei Shao with contravening U.S. export-control laws.</description>
-      <pubDate>Wed, 09 Dec 2026 14:57:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Robot Soldiers, Satellites Help China Push Boundaries of Military Tech</title>
-      <link>https://www.wsj.com/world/china/robot-soldiers-satellites-help-china-push-boundaries-of-military-tech-955800b4?mod=rss_worldnews</link>
-      <description>The breadth of China’s military expansion is in the spotlight this week with the public display of new military hardware.</description>
-      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>China’s Push for Influence in the South Pacific Is Running Into Resistance</title>
       <link>https://www.wsj.com/world/chinas-push-for-influence-in-the-south-pacific-is-running-into-resistance-2f51f7e5?mod=rss_worldnews</link>
       <description>Washington is enjoying a boost in the region’s strategic islands as political winds shift and Australia pursues aggressive diplomacy.</description>
@@ -63,12 +57,6 @@
       <link>https://www.wsj.com/world/the-u-s-navys-new-insurance-policy-for-war-with-china-is-an-australian-base-764af616?mod=rss_worldnews</link>
       <description>The Pentagon plans to deploy submarines to an expanding facility in allies’ strategy to deter Beijing.</description>
       <pubDate>Sun, 08 Feb 2026 03:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.</title>
-      <link>https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c?mod=rss_worldnews</link>
-      <description>China’s stranglehold on global manufacturing is squeezing factories around the world. “This is a crucial strategic vulnerability.”</description>
-      <pubDate>Mon, 07 Dec 2026 02:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week</title>
