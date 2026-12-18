@@ -5,10 +5,10 @@
     <link>https://www.wsj.com/world</link>
     <description>Custom RSS feed for WSJ_China</description>
     <item>
-      <title>Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up</title>
-      <link>https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews</link>
-      <description>Plus, Trump vetoes the new Epstein records bill, and our columnist explains why the search for value in the stock market has gotten so weird.</description>
-      <pubDate>Thu, 17 Dec 2026 10:45:00 GMT</pubDate>
+      <title>Opinion | All Howard Lutnick’s Chip Diversions</title>
+      <link>https://www.wsj.com/opinion/howard-lutnick-congress-nvidia-china-chip-exports-c4131fa1?mod=rss_worldnews</link>
+      <description>Was going soft on Nvidia exports part of a policy to appease China?</description>
+      <pubDate>Thu, 17 Dec 2026 22:59:00 GMT</pubDate>
     </item>
     <item>
       <title>As Trump and Xi Draw Closer, the U.S. and China Are Drifting Farther Apart</title>
@@ -51,6 +51,12 @@
       <link>https://www.wsj.com/world/the-u-s-navys-new-insurance-policy-for-war-with-china-is-an-australian-base-764af616?mod=rss_worldnews</link>
       <description>The Pentagon plans to deploy submarines to an expanding facility in allies’ strategy to deter Beijing.</description>
       <pubDate>Sun, 08 Feb 2026 03:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up</title>
+      <link>https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews</link>
+      <description>Plus, Trump vetoes the new Epstein records bill, and our columnist explains why the search for value in the stock market has gotten so weird.</description>
+      <pubDate>Thu, 17 Dec 2026 10:45:00 GMT</pubDate>
     </item>
     <item>
       <title>China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans</title>
