@@ -5,10 +5,10 @@
     <link>https://www.wsj.com/world</link>
     <description>Custom RSS feed for WSJ_China</description>
     <item>
-      <title>America’s Fight With Canada Has a Surprise Winner: China</title>
-      <link>https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0?mod=rss_worldnews</link>
-      <description>Beijing seizes an opening as Mark Carney tries to steer “middle powers” away from their dependency on the U.S. economy and dollar.</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Xi’s New Year Speech Projects Image of a Resilient, Innovative China</title>
+      <link>https://www.wsj.com/world/china/xis-new-year-speech-projects-image-of-a-resilient-innovative-china-3d78e160?mod=rss_worldnews</link>
+      <description>His annual televised message touted the nation’s strength in technology and diplomacy, setting up an expected fourth term for the Chinese leader.</description>
+      <pubDate>Thu, 31 Dec 2026 14:04:00 GMT</pubDate>
     </item>
     <item>
       <title>With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan</title>
@@ -21,6 +21,12 @@
       <link>https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews</link>
       <description>Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.</description>
       <pubDate>Mon, 28 Dec 2026 06:07:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>America’s Fight With Canada Has a Surprise Winner: China</title>
+      <link>https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0?mod=rss_worldnews</link>
+      <description>Beijing seizes an opening as Mark Carney tries to steer “middle powers” away from their dependency on the U.S. economy and dollar.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill</title>
@@ -47,12 +53,6 @@
       <pubDate>Sun, 27 Dec 2026 01:53:00 GMT</pubDate>
     </item>
     <item>
-      <title>The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots</title>
-      <link>https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b?mod=rss_worldnews</link>
-      <description>An arrest and an extradition advanced the long, slow battle against a network whose alleged mastermind remains out of reach.</description>
-      <pubDate>Fri, 25 Dec 2026 03:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>China’s Push for Influence in the South Pacific Is Running Into Resistance</title>
       <link>https://www.wsj.com/world/chinas-push-for-influence-in-the-south-pacific-is-running-into-resistance-2f51f7e5?mod=rss_worldnews</link>
       <description>Washington is enjoying a boost in the region’s strategic islands as political winds shift and Australia pursues aggressive diplomacy.</description>
@@ -69,6 +69,12 @@
       <link>https://www.wsj.com/world/the-u-s-navys-new-insurance-policy-for-war-with-china-is-an-australian-base-764af616?mod=rss_worldnews</link>
       <description>The Pentagon plans to deploy submarines to an expanding facility in allies’ strategy to deter Beijing.</description>
       <pubDate>Sun, 08 Feb 2026 03:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>America’s Fight With Canada Has a Surprise Winner: China</title>
+      <link>https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0?mod=rss_worldnews</link>
+      <description>Beijing seizes an opening as Mark Carney tries to steer “middle powers” away from their dependency on the U.S. economy and dollar.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
